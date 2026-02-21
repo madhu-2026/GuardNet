@@ -1,0 +1,79 @@
+.dashboard-c {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  /*padding: 20px;*/
+  background: #0f172a;
+  min-height: 100vh;
+  color: white;
+  width: 100vw;        
+  margin: 0;
+  padding: 0;
+}
+
+.section-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #475569;
+  padding-bottom: 5px;
+}
+
+.dashboard-feed {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+.video-feed {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.dashboard-alerts {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 12px;
+  overflow-y: auto;
+  max-height: 80vh;
+}
+
+.no-alerts {
+  color: #22c55e;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.alert-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.alert-item {
+  background: #dc2626;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.alert-location {
+  color: #fbbf24;
+}
+.alert-time {
+  font-size: 0.8rem;
+  color: #d1d5db;
+}
+.flash-alert {
+  animation: flash-bg 0.5s ease-in-out;
+}
+
+@keyframes flash-bg {
+  0% { background-color: rgba(255, 0, 0, 0.2); }
+  50% { background-color: rgba(255, 0, 0, 0.5); }
+  100% { background-color: transparent; }
+}

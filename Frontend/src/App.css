@@ -1,0 +1,82 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.App {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.App-header {
+  text-align: center;
+  padding: 2rem;
+}
+
+.App-link {
+  color: #61dafb;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.App-link:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.App-link img {
+  width: 120px;
+  height: 120px;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+/* Custom animations */
+@keyframes pulse-border {
+  0%, 100% {
+    border-color: rgb(209, 213, 219);
+  }
+  50% {
+    border-color: rgb(59, 130, 246);
+  }
+}
+
+.upload-zone:hover {
+  animation: pulse-border 2s infinite;
+}
+
+/* Threat level animations */
+@keyframes alert-glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(239, 68, 68, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.8);
+  }
+}
+
+.threat-critical {
+  animation: alert-glow 2s infinite;
+}
+
+/* Smooth transitions */
+* {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
